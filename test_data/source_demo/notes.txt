@@ -1,1 +1,0 @@
-Sample text file inside test_data/source_demo for verifying tar archive contents.
